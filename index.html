@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elite iPhones</title>
+<style>
+body{font-family:Arial,Helvetica,sans-serif;margin:0;background:#111;color:#fff}
+header{background:#000;padding:20px;text-align:center}
+header img{max-width:220px;margin-bottom:10px}
+nav{display:flex;justify-content:center;gap:25px;background:#1a1a1a;padding:12px}
+nav a{color:#fff;text-decoration:none;font-weight:bold}
+.hero{padding:70px 20px;text-align:center;background:linear-gradient(135deg,#111,#222)}
+.hero h2{font-size:38px;margin-bottom:10px}
+.banner{background:#000;padding:25px;text-align:center;font-size:20px;font-weight:bold;border-top:1px solid #333;border-bottom:1px solid #333}
+.timer{font-size:22px;margin-top:10px;color:#25D366}
+.btn{display:inline-block;background:#25D366;color:#fff;padding:12px 20px;border-radius:6px;text-decoration:none;font-weight:bold;margin-top:10px}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:25px;padding:40px}
+.card{background:#1c1c1c;padding:20px;border-radius:12px;text-align:center;position:relative;transition:transform .3s, box-shadow .3s}
+.card:hover{transform:scale(1.05);box-shadow:0 0 20px rgba(255,255,255,0.2)}
+.card img{max-width:100%;border-radius:8px}
+.card h3{margin:10px 0}
+.price{font-size:22px;font-weight:bold;margin:5px 0}
+.installments{font-size:14px;color:#ccc}
+.stock{position:absolute;top:10px;left:10px;background:#e63946;padding:5px 10px;border-radius:6px;font-size:12px}
+.viewing{font-size:13px;color:#9be564;margin-top:6px}
+.section-title{text-align:center;font-size:28px;margin-top:30px}
+.reviews{padding:40px;background:#151515;text-align:center}
+.review{max-width:600px;margin:20px auto;background:#1c1c1c;padding:20px;border-radius:10px}
+footer{text-align:center;padding:25px;background:#000;margin-top:20px}
+
+.whatsapp-float{position:fixed;bottom:20px;right:20px;background:#25D366;color:white;border-radius:50px;padding:15px 18px;font-weight:bold;text-decoration:none;box-shadow:0 4px 10px rgba(0,0,0,0.4)}
+
+.purchase-popup{position:fixed;bottom:90px;left:20px;background:#1c1c1c;padding:12px 16px;border-radius:8px;box-shadow:0 0 10px rgba(0,0,0,0.5);font-size:14px;display:none}
+</style>
+</head>
+<body>
+
+<header>
+<img src="logo4.png" alt="Elite iPhones">
+<h1>Elite iPhones</h1>
+<p>Tecnologia de elite na sua mão</p>
+</header>
+
+<nav>
+<a href="#baratos">iPhones Baratos</a>
+<a href="#produtos">Todos</a>
+<a href="#avaliacoes">Avaliações</a>
+<a href="#contato">Contato</a>
+</nav>
+
+<section class="hero">
+<h2>Promoção de iPhones Seminovos</h2>
+<p>Aparelhos testados • Garantia • Envio para todo Brasil</p>
+<div class="timer" id="countdown"></div>
+<a class="btn" href="https://wa.me/5513955431011">Comprar pelo WhatsApp</a>
+</section>
+
+<div class="banner">🔥 PROMOÇÃO DA SEMANA • PREÇOS ABAIXO DO MERCADO 🔥</div>
+
+<h2 class="section-title" id="baratos">🔥 iPhones abaixo de R$1500</h2>
+<section class="products">
+<div class="card">
+<div class="stock">Restam 3</div>
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/IPhone_11_Pro_Max_Midnight_Green.svg/512px-IPhone_11_Pro_Max_Midnight_Green.svg.png">
+<h3>iPhone 11</h3>
+<p>64GB • Seminovo</p>
+<p class="price">R$ 1.199</p>
+<p class="installments">ou 12x de R$ 99</p>
+<p class="viewing" id="view1"></p>
+<a class="btn" href="https://wa.me/5513955431011">Comprar</a>
+</div>
+</section>
+
+<h2 class="section-title" id="produtos">📱 Todos os Modelos</h2>
+<section class="products">
+
+<div class="card">
+<div class="stock">Restam 2</div>
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/IPhone_12_Pro_Graphite.svg/512px-IPhone_12_Pro_Graphite.svg.png">
+<h3>iPhone 12</h3>
+<p class="price">R$ 1.599</p>
+<p class="installments">12x de R$ 132</p>
+<p class="viewing" id="view2"></p>
+<a class="btn" href="https://wa.me/5513955431011">Comprar</a>
+</div>
+
+<div class="card">
+<div class="stock">Restam 2</div>
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/IPhone_13_Pro_Graphite.svg/512px-IPhone_13_Pro_Graphite.svg.png">
+<h3>iPhone 13</h3>
+<p class="price">R$ 2.199</p>
+<p class="installments">12x de R$ 183</p>
+<p class="viewing" id="view3"></p>
+<a class="btn" href="https://wa.me/5513955431011">Comprar</a>
+</div>
+
+<div class="card">
+<div class="stock">Restam 1</div>
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/IPhone_14_Pro.svg/512px-IPhone_14_Pro.svg.png">
+<h3>iPhone 14</h3>
+<p class="price">R$ 2.999</p>
+<p class="installments">12x de R$ 249</p>
+<p class="viewing" id="view4"></p>
+<a class="btn" href="https://wa.me/5513955431011">Comprar</a>
+</div>
+
+<div class="card">
+<div class="stock">Novo</div>
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/IPhone_15_Pro_Blue_Titanium.svg/512px-IPhone_15_Pro_Blue_Titanium.svg.png">
+<h3>iPhone 15</h3>
+<p class="price">R$ 4.299</p>
+<p class="installments">12x de R$ 358</p>
+<p class="viewing" id="view5"></p>
+<a class="btn" href="https://wa.me/5513955431011">Comprar</a>
+</div>
+
+</section>
+
+<section id="avaliacoes" class="reviews">
+<h2>⭐ Avaliações de Clientes</h2>
+<div class="review">⭐⭐⭐⭐⭐ "Entrega rápida e iPhone perfeito" — Marcos</div>
+<div class="review">⭐⭐⭐⭐⭐ "Preço muito bom" — Juliana</div>
+<div class="review">⭐⭐⭐⭐⭐ "Loja confiável" — Carlos</div>
+</section>
+
+<section id="contato" class="hero">
+<h2>Fale com a Elite iPhones</h2>
+<p><strong>WhatsApp: (13) 95543-1011</strong></p>
+<a class="btn" href="https://wa.me/5513955431011">Conversar Agora</a>
+</section>
+
+<footer>
+<p>© 2026 Elite iPhones</p>
+</footer>
+
+<a class="whatsapp-float" href="https://wa.me/5513955431011">WhatsApp</a>
+<div class="purchase-popup" id="popup"></div>
+
+<script>
+function randomViewers(){return Math.floor(Math.random()*15)+5}
+['view1','view2','view3','view4','view5'].forEach(id=>{
+ let el=document.getElementById(id)
+ if(el) el.innerText=randomViewers()+" pessoas vendo agora"
+})
+
+let time=7200
+function updateTimer(){
+let h=Math.floor(time/3600)
+let m=Math.floor((time%3600)/60)
+let s=time%60
+
+document.getElementById('countdown').innerText="⏳ Promoção termina em: "+h+"h "+m+"m "+s+"s"
+if(time>0){time--}
+}
+setInterval(updateTimer,1000)
+updateTimer()
+
+const names=["João","Maria","Pedro","Lucas","Ana","Carlos"]
+const phones=["iPhone 11","iPhone 12","iPhone 13","iPhone 14","iPhone 15"]
+
+function showPopup(){
+let name=names[Math.floor(Math.random()*names.length)]
+let phone=phones[Math.floor(Math.random()*phones.length)]
+let popup=document.getElementById('popup')
+popup.innerText=name+" acabou de comprar um "+phone
+popup.style.display='block'
+setTimeout(()=>popup.style.display='none',4000)
+}
+
+setInterval(showPopup,9000)
+</script>
+
+</body>
+</html>
